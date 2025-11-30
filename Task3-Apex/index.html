@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apex Planet Tasks</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 class="section-title">TASK 1: Responsive Design</h2>
+
+<div class="container">
+    <div class="box">Box 1</div>
+    <div class="box">Box 2</div>
+    <div class="box">Box 3</div>
+</div>
+
+<h2 class="section-title">TASK 2: Interactive Quiz</h2>
+
+<div id="quiz"></div>
+<div id="quiz-result" class="result"></div>
+
+<h2 class="section-title">TASK 2: Image Carousel</h2>
+
+<div class="carousel">
+    <div class="images" id="slideBox">
+        <img src="https://picsum.photos/id/1015/400/250">
+        <img src="https://picsum.photos/id/1025/400/250">
+        <img src="https://picsum.photos/id/1035/400/250">
+    </div>
+</div>
+
+<div class="carousel-buttons">
+    <button onclick="prev()">Prev</button>
+    <button onclick="next()">Next</button>
+</div>
+
+<h2 class="section-title">TASK 3: Weather API Fetch</h2>
+
+<div class="weather-box">
+    <input id="city" placeholder="Enter city..." class="input">
+    <button class="btn" onclick="getWeather()">Get Weather</button>
+    <h3 id="weather-output"></h3>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
